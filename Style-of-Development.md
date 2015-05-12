@@ -1,7 +1,7 @@
 #Style of Development
 ##1. SCM strategy
 The fota project uses the git flow as the SCM strategy.
-![](http://pic002.cnblogs.com/images/2012/453229/2012112819382145.jpg)
+![](http://static.oschina.net/uploads/space/2014/1009/200703_Sc49_222173.png)
 
 
 
