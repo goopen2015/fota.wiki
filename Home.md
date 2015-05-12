@@ -1,1 +1,4 @@
-Welcome to the fota wiki!
+**Welcome to the fota wiki!**
+
+* style of development
+
